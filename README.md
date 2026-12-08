@@ -28,8 +28,8 @@
     <a href="https://github.com/Tilhr-Technology/Tilhr-Technology"><strong>Explore the docs »</strong></a>
     <br />
     <br />
-    <a href="https://tilhr.tech">View Demo</a>
-    ·
+    <strong>Historical site; no live demo is maintained.</strong>
+    <br />
     <a href="https://github.com/Tilhr-Technology/Tilhr-Technology/issues">Report Bug</a>
     ·
     <a href="https://github.com/Tilhr-Technology/Tilhr-Technology/issues">Request Feature</a>
@@ -197,7 +197,7 @@ Distributed under the MIT License. See `LICENSE.txt` for more information.
 <!-- CONTACT -->
 ## Contact
 
-Tilhr Technology - [@TM44_](https://twitter.com/TM44_) - support@tilhr.tech
+Tilhr Technology is an archive; no active support channel is maintained.
 
 Project Link: [https://github.com/Tilhr-Technology/](https://github.com/Tilhr-Technology/)
 
