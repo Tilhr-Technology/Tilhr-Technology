@@ -1,3 +1,9 @@
+# Historical sample archive
+
+> **Archive only.** The beta website, application material, and README template below are historical samples, not installation instructions or maintained services. Do not deploy them as-is.
+
+[About this archive](about.md) · [Current work (@tilhr)](https://github.com/tilhr)
+
 <div id="top"></div>
 
 <!-- PROJECT SHIELDS -->
