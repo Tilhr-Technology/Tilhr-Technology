@@ -1,2 +1,2 @@
 # Tilhr-Technology
-Open source applications by www.tilhr.tech
+Historical open-source application material from Tilhr Technology.
